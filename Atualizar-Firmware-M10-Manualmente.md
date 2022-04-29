@@ -1,4 +1,15 @@
 # Como atualizar o M10 manualmente
+
+<hr>
+
+**OBS 1: O firmware mencionado nesse documento é compativel e deve ser utilizado apenas com o M10.**<br>
+**OBS 2: Esse procedimento de atualização é para casos especificos em que houver algum problema ao atualizar o equipamento pelas configurações.**
+
+Para atualizar seu equipamento pelas configurações, seguir o passo a passo:
+Configurações > sobre o telefone > actualização de sistema > verificar atualização.
+
+<hr>
+
 Para iniciarmos a atualização manual do firmware, é necessário fazer o download do 
 arquivo <b>“[B2381_A1_ELGIN_V1.0.4_20210811-OTA](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/blob/master/Firmware/B2381_A1_ELGIN_V1.0.4_20210811-OTA.zip)”</b> no equipamento M10. O arquivo 
 se encontra em nosso GitHub, na pasta <b>“[PDV_Android_M8_M10/Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/tree/master/Firmware)”.</b>
