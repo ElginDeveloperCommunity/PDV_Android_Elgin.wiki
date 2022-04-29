@@ -33,7 +33,11 @@ exemplo, utilizamos a pasta <b>“/Download”</b> e execute o arquivo.
 
 ![07](https://user-images.githubusercontent.com/78883867/165961066-cf2a9ab4-0a92-4ff5-a9c1-99e7495990c0.png)
 
-**6º** Após selecionar o arquivo do firmware da atualização, vai iniciar a atualização conforme imagem abaixo:
+**6º** Quando finalizar a atualização, seleciona a opção “**Reboot system now**”, o 
+equipamento será reiniciado e estará atualizado.
+
+**OBS: Para confirmar se o equipamento foi atualizado corretamente, verificar em suas configurações a versão do firmware, conforme o passo a passo:**
+**Configurações > sobre o telefone > Actualização de sistema > Versão atual 1.0.4**
 
 ![08](https://user-images.githubusercontent.com/78883867/165961099-5f952e9c-b001-40d4-901f-b067b84c4fe6.png)
 
