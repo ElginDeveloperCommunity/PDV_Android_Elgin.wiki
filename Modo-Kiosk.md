@@ -18,6 +18,8 @@
 7. Depois disso, navegue até a opção **[Reboot system now]** e aguarde o M10 reiniciar.
 <img src='https://user-images.githubusercontent.com/78883867/215533583-3cdf0fd7-e9cb-4b9e-ae08-317daaf271ad.jpg' width='300px' height='450px' />
 
+# Documentação Modo Kiosk
+Acesse a documentação [aqui](https://elgindevelopercommunity.github.io/group__ma7.html).
 
 # Exemplo Modo Kiosk
 
