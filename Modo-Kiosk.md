@@ -1,3 +1,27 @@
+# Atualização do Firmware
+## Atualizar Firmware com suporte ao Modo Kiosk
+
+1. Faça o download [desse arquivo do firmware do M10](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/blob/master/Firmware/B2381_A1_ELGIN_V1.1.0_20221229-OTA.zip) na pasta `Downloads` do seu M10.
+2. Desligue o M10 e depois o ligue pressionando o botão **power** e **vol+** para acessar o boot do aparelho
+3. Usando apenas o botão **vol+** navegue até a opção **[Recovery]** e entre nessa opção com o botão **vol-**
+<img src='https://user-images.githubusercontent.com/78883867/215530256-ea66158f-ad15-4a72-b114-60370260bfd4.jpg' width='300px' />
+
+4. Com os botões **vol+** e **vol-** navegue até a opção `_apply update from SD card_` e entre nesta opção com o botão **power** e aguarde até que a próxima página seja carregada
+<img src='https://user-images.githubusercontent.com/78883867/215531014-2c0fabdb-d6fb-47d6-8400-1c6401714339.jpg' width='300px' height='450px' />
+
+5. Va até o diretório ` >> media >> 0 >> Download` e selecione o arquivo que baixamos no primeiro passo.
+<img src='https://user-images.githubusercontent.com/78883867/215531208-e14fbe7c-2e0d-474b-a2b5-38773a378d68.jpg' width='300px' height='450px' />
+<img src='https://user-images.githubusercontent.com/78883867/215531166-9328e748-3e09-41b6-87ad-6deb1304aaf1.jpg' width='300px' height='450px' />
+<img src='https://user-images.githubusercontent.com/78883867/215531190-fe54d9ed-7c57-44b1-b0eb-5f17d9f43385.jpg' width='300px' height='450px' />
+<img src='https://user-images.githubusercontent.com/78883867/215531199-5b4b067f-0c00-47ea-b23e-04cd33f5a415.jpg' width='300px' height='450px' />
+
+6. Aguarde o processo terminar...
+<img src='https://user-images.githubusercontent.com/78883867/215533852-2fcd0461-674e-445e-9f9f-0fea9fa9b153.jpg' width='300px' height='450px' />
+
+7. Depois disso, navegue até a opção **[Reboot system now]** e aguarde o M10 reiniciar.
+<img src='https://user-images.githubusercontent.com/78883867/215533583-3cdf0fd7-e9cb-4b9e-ae08-317daaf271ad.jpg' width='300px' height='450px' />
+
+
 # Exemplo Modo Kiosk
 
 Abaixo está o arquivo zipado que contém o apk para que você possa instalar no seu M10 e já testar essas novas funcionalidades! Único requisito é ter atualizado o firmware conforme explicado acima.<br>
