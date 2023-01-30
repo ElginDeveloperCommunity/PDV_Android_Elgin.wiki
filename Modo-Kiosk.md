@@ -25,7 +25,7 @@ Antes de usar as funções para habilitar o modo kiosk, na interface do M10 apar
 <br>
 <img src='https://user-images.githubusercontent.com/78883867/215575957-e79e862f-e2d2-4219-8de0-c10b8e9a8ec9.jpg' width='600px' />
 
-Após chamar as funções descritas na [documentação], desabilitando a barra de navegação e a barra de status o M10 terá a seguinte aparência:
+Após chamar as funções descritas na [documentação](https://elgindevelopercommunity.github.io/group__ma7.html), desabilitando a barra de navegação e a barra de status o M10 terá a seguinte aparência:
 <br>
 <img src='https://user-images.githubusercontent.com/78883867/215576202-6fea40cd-ef9a-4098-bfdf-d364b7b54a17.jpg' width='600px' />
 
