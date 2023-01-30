@@ -21,6 +21,13 @@
 # Documentação Modo Kiosk
 Acesse a documentação [aqui](https://elgindevelopercommunity.github.io/group__ma7.html).
 
+Antes de usar as funções para habilitar o modo kiosk, na interface do M10 aparecem a barra de navegação na direita e a barra de status na parte superior.
+<img src='https://user-images.githubusercontent.com/78883867/215575957-e79e862f-e2d2-4219-8de0-c10b8e9a8ec9.jpg' width='600px' />
+
+Após chamar as funções descritas na [documentação], desabilitando a barra de navegação e a barra de status o M10 terá a seguinte aparência:
+<img src='https://user-images.githubusercontent.com/78883867/215576202-6fea40cd-ef9a-4098-bfdf-d364b7b54a17.jpg' width='600px' />
+
+
 # Exemplo Modo Kiosk
 
 Abaixo está o arquivo zipado que contém o apk para que você possa instalar no seu M10 e já testar essas novas funcionalidades! Único requisito é ter atualizado o firmware conforme explicado acima.<br>
