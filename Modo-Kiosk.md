@@ -11,9 +11,6 @@
 
 5. Va até o diretório ` >> media >> 0 >> Download` e selecione o arquivo que baixamos no primeiro passo.
 <img src='https://user-images.githubusercontent.com/78883867/215531208-e14fbe7c-2e0d-474b-a2b5-38773a378d68.jpg' width='300px' height='450px' />
-<img src='https://user-images.githubusercontent.com/78883867/215531166-9328e748-3e09-41b6-87ad-6deb1304aaf1.jpg' width='300px' height='450px' />
-<img src='https://user-images.githubusercontent.com/78883867/215531190-fe54d9ed-7c57-44b1-b0eb-5f17d9f43385.jpg' width='300px' height='450px' />
-<img src='https://user-images.githubusercontent.com/78883867/215531199-5b4b067f-0c00-47ea-b23e-04cd33f5a415.jpg' width='300px' height='450px' />
 
 6. Aguarde o processo terminar...
 <img src='https://user-images.githubusercontent.com/78883867/215533852-2fcd0461-674e-445e-9f9f-0fea9fa9b153.jpg' width='300px' height='450px' />
