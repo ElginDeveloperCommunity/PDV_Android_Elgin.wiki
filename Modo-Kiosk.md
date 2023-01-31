@@ -1,6 +1,28 @@
 # Atualização do Firmware
 ## Atualizar Firmware com suporte ao Modo Kiosk
 
+Para que seja possível utilizar o Modo Kiosk no M10 é requisito ter a versão de firmware do M10 1.1.0 ou maior.
+
+Para atualizar siga um dos seguintes 2 métodos:
+
+### Método 1
+
+1. Anote o Número de Série do seu M10 que está na etiqueta na parte inferior do equipamento.
+<br>
+<img src='https://user-images.githubusercontent.com/78883867/215883989-0fb2afd3-2041-4dd8-877e-da15f535b6be.jpg' width='500px' />
+<br>
+<br>
+
+2. Em seguida, entre em contato com a Equipe de Suporte Elgin por meio do [grupo de WhatsApp](https://chat.whatsapp.com/Dx3ktBdDPL8DfdkVNk0Ogl) e envie o Número de Série do seu M10, a equipe irá fazer a atualização a distância e te avisar quando estiver pronto.
+
+
+3. Vá para o tópico [Documentação Modo Kiosk](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/wiki/Modo-Kiosk#documenta%C3%A7%C3%A3o-modo-kiosk) e comece a usar o Modo Kiosk no M10 nos seus projetos.
+
+Qualquer dúvida, mande uma mensagem na [Comunidade Elgin Lounge](https://chat.whatsapp.com/Dx3ktBdDPL8DfdkVNk0Ogl) e vamos te ajudar!
+
+
+### Método 2
+
 1. Faça o download [desse arquivo do firmware do M10](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/blob/master/Firmware/B2381_A1_ELGIN_V1.1.0_20221229-OTA.zip) na pasta `Downloads` do seu M10.
 2. Desligue o M10 e depois o ligue pressionando o botão **power** e **vol+** para acessar o boot do aparelho
 3. Usando apenas o botão **vol+** navegue até a opção **[Recovery]** e entre nessa opção com o botão **vol-**
