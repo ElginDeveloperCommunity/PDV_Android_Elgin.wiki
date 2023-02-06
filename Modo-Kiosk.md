@@ -1,4 +1,16 @@
-# Atualização do Firmware
+# Teste o Modo Kiosk
+
+Para testar o Modo Kiosk, siga os seguintes passos:
+
+1. é necessário que o Firmware do seu M10 esteja atualizado para o suporte ao Modo Kiosk. Clique [aqui](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/wiki/Modo-Kiosk#atualizar-firmware-com-suporte-ao-modo-kiosk) e siga o passo a passo de atualização do firmware.
+
+2. Agora que você atualizou o firmware do seu M10, você já está apto para testar o Modo Kiosk com o nosso [AppExperience](https://play.google.com/store/apps/details?id=com.elgin.flutter_m8). Clique [aqui](https://play.google.com/store/apps/details?id=com.elgin.flutter_m8) e baixe da playstore no seu M10. 
+
+3. Com o aplicativo instalado, agora é hora de ver o *Modo Kiosk* funcionando! Abra o AppExperience e selecione a opção `Modo Kiosk`. Agora ao clicar nas opções você já poderá ver os efeitos das funções descritas na nossa [documentação](https://elgindevelopercommunity.github.io/group__ma7.html).
+
+4. Agora você já está pronto para `<>codar</>`!
+Com a nossa [documentação](https://elgindevelopercommunity.github.io/group__ma7.html) e com o [aplicativo exemplo AppExperience](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/tree/master/Exemplos/App_eXperience_Flutter) para você usar como referência do uso das funções, você já pode aplicar no seu projeto essa nova funcionalidade.
+
 ## Atualizar Firmware com suporte ao Modo Kiosk
 
 Para que seja possível utilizar o Modo Kiosk no M10 é requisito ter a versão de firmware do M10 1.1.0 ou maior.
