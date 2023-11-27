@@ -12,4 +12,4 @@ Para uma melhor performance do seu aplicativo com os novos equipamentos, você p
 
 ![image](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/assets/19579349/ca3f054f-c0e3-49e3-a9e0-8255e9784667)
 
-Atenção! Caso queira deixar o aplicativo compatível também com os modelos M8/M10, não remova a biblioteca anterior, apenas adicione a nova conforme fizemos no print acima.
+"Atenção! Caso queira deixar o aplicativo compatível também com os modelos M8/M10, não remova a biblioteca "minipdvm8", apenas adicione a nova conforme fizemos no print acima."
