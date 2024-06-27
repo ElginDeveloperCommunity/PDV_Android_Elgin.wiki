@@ -1,6 +1,6 @@
 Para uma melhor performance do seu aplicativo com os novos equipamentos, você precisará recompilar a aplicação com a nova biblioteca, e adicionar apenas 2 dependências, conforme mostraremos abaixo.
 
-1 - Para compatibilizar o seu aplicativo com os novos dispositivos Android (linha POS GO),Baixe a nova biblioteca [clicando aqui!](https://drive.google.com/file/d/1tQkUJL6PsQ5eOXpIBmbqb-CdMK0qBAVg/view?usp=sharing)
+1 - Para compatibilizar o seu aplicativo com os novos dispositivos Android (linha POS GO),Baixe a nova biblioteca [clicando aqui!][(https://drive.google.com/file/d/1tQkUJL6PsQ5eOXpIBmbqb-CdMK0qBAVg/view?usp=sharing)](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/tree/master/Bibliotecas)
 
 2 - No seu código, abra o arquivo 'Build.gradle' 
 
