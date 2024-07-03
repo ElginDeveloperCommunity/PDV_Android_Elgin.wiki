@@ -2,7 +2,7 @@
 
 Para testar o Modo Kiosk, siga os seguintes passos:
 
-1. é necessário que o Firmware do seu M10 esteja atualizado para o suporte ao Modo Kiosk. Clique [aqui](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/wiki/Modo-Kiosk#atualizar-firmware-com-suporte-ao-modo-kiosk) e siga o passo a passo de atualização do firmware.
+1. é necessário que o Firmware do seu M10 esteja atualizado para o suporte ao Modo Kiosk. Clique [aqui](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Modo-Kiosk#atualizar-firmware-com-suporte-ao-modo-kiosk) e siga o passo a passo de atualização do firmware.
 
 2. Agora que você atualizou o firmware do seu M10, você já está apto para testar o Modo Kiosk com o nosso [AppExperience](https://play.google.com/store/apps/details?id=com.elgin.flutter_m8). Clique [aqui](https://play.google.com/store/apps/details?id=com.elgin.flutter_m8) e baixe da playstore no seu M10. 
 
@@ -28,14 +28,14 @@ Para atualizar siga um dos seguintes 2 métodos:
 2. Em seguida, entre em contato com a Equipe de Suporte Elgin por meio do [grupo de WhatsApp](https://chat.whatsapp.com/Dx3ktBdDPL8DfdkVNk0Ogl) e envie o Número de Série do seu M10, a equipe irá fazer a atualização a distância e te avisar quando estiver pronto.
 
 
-3. Vá para o tópico [Documentação Modo Kiosk](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/wiki/Modo-Kiosk#documenta%C3%A7%C3%A3o-modo-kiosk) e comece a usar o Modo Kiosk no M10 nos seus projetos.
+3. Vá para o tópico [Documentação Modo Kiosk](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Modo-Kiosk#documenta%C3%A7%C3%A3o-modo-kiosk) e comece a usar o Modo Kiosk no M10 nos seus projetos.
 
-Qualquer dúvida, mande uma mensagem na [Comunidade Elgin Lounge](https://chat.whatsapp.com/Dx3ktBdDPL8DfdkVNk0Ogl) e vamos te ajudar!
+Qualquer dúvida, mande uma mensagem para a [Equipe de Homologação](https://elgin.com.br/automacao/developers/suporte-tecnico) e vamos te ajudar!
 
 
 ### Método 2
 
-1. Faça o download [desse arquivo do firmware do M10](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/blob/master/Firmware/B2381_A1_ELGIN_V1.1.0_20221229-OTA.zip) na pasta `Downloads` do seu M10.
+1. Faça o download [desse arquivo do firmware do M10](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/blob/master/Firmware/B2381_A1_ELGIN_V1.1.0_20221229-OTA.zip) na pasta `Downloads` do seu M10.
 2. Desligue o M10 e depois o ligue pressionando o botão **power** e **vol+** para acessar o boot do aparelho
 3. Usando apenas o botão **vol+** navegue até a opção **[Recovery]** e entre nessa opção com o botão **vol-**
 <img src='https://user-images.githubusercontent.com/78883867/215530256-ea66158f-ad15-4a72-b114-60370260bfd4.jpg' width='300px' />
@@ -67,7 +67,7 @@ Após chamar as funções descritas na [documentação](https://elgindeveloperco
 # Exemplo Modo Kiosk
 
 Abaixo está o arquivo zipado que contém o apk para que você possa instalar no seu M10 e já testar essas novas funcionalidades! Único requisito é ter atualizado o firmware conforme explicado acima.<br>
-[APK Exemplo-M10-Modo-Kiosk.zip](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/files/10522393/Exemplo-M10-Modo-Kiosk.zip)
+[APK Exemplo-M10-Modo-Kiosk.zip](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/files/10522393/Exemplo-M10-Modo-Kiosk.zip)
 
 A seguir também o código fonte desse exemplo para que você possa usar de referência para implementar essa funcionalidade no seu projeto:<br>
-[Fonte Exemplo-M10-Modo-Kiosk.zip](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/files/10522385/Exemplo-M10-Modo-Kiosk.zip)
+[Fonte Exemplo-M10-Modo-Kiosk.zip](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/files/10522385/Exemplo-M10-Modo-Kiosk.zip)
