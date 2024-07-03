@@ -7,7 +7,7 @@ Nesta documentação iremos mostrar como se conectar ao Mini PDV Android M10 uti
 
 ### Pré Setup:
 1. Caso você já tenha um pacote ADB na sua máquina, pode utilizar o já existe ou baixe o nosso pacote de exemplo nesse link:
-[ADB.zip](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/files/12704253/ADB.zip)
+[ADB.zip](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/files/12704253/ADB.zip)
 
 
 2. No M10, garanta que já ativou o modo desenvolvedor, tocando 7 vezes em cima da versão de firmware do equipamento:  
@@ -59,7 +59,7 @@ O caminho completo é Menu > Configurar > Sobre o telefone > Número da versão.
 
 ### Usando o ADB
 
-9. Como teste, vamos fazer a instalação do AppExperience Elgin e a coleta do logcat desse app logo na sequência. Baixe o apk nesse link [Elgin_AppExperience_Java.apk](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/blob/master/Exemplos/App_eXperience_Java/Elgin_AppExperience_Java.apk) e copie ele para o mesmo diretório onde está o seu pacote ADB:  
+9. Como teste, vamos fazer a instalação do AppExperience Elgin e a coleta do logcat desse app logo na sequência. Baixe o apk nesse link [Elgin_AppExperience_Java.apk](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/blob/master/Exemplos/App_eXperience_Java/Elgin_AppExperience_Java.apk) e copie ele para o mesmo diretório onde está o seu pacote ADB:  
 <br></br>
 ![image](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/assets/78883867/91b1cb52-e4f0-44f4-96d7-d4e4aa5b9c05)
 <br></br>
@@ -85,8 +85,8 @@ De acordo com o comando que você executou, será salvo um arquivo ".txt" com o 
 <br></br>
 <br></br>
 
-Caso tenha qualquer problema nesse processo, mande uma mensagem para [Felipe Moreira](https://wa.me/+5511999560200) ou [Marlon Muniz](https://wa.me/+5541996727740) e vamos te ajudar no que precisar.
+Caso tenha qualquer problema nesse processo, mande uma mensagem para nossa [equipe de homologação](https://elgin.com.br/automacao/developers/suporte-tecnico) e vamos te ajudar no que precisar.
 <br></br>
 
 Abraço e até a próxima!  
-Elgin Developers Community
+Comunidade de Desenvolvedores Elgin
