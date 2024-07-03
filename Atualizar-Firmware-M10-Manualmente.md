@@ -11,8 +11,7 @@ Configurações > sobre o telefone > actualização de sistema > verificar atual
 <hr>
 
 Para iniciarmos a atualização manual do firmware, é necessário fazer o download do 
-arquivo de firmware desejado, disponível no diretório <b>“[Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/blob/master/Firmware)”</b> no equipamento M10. O arquivo 
-se encontra em nosso GitHub, na pasta <b>“[PDV_Android_M8_M10/Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/tree/master/Firmware)”.</b>
+arquivo de firmware desejado, disponível no diretório <b>“[Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/blob/master/Firmware)”</b> no equipamento M10.
 
 ## Passo a passo para a atualização
 **1º** Com o equipamento desligado, pressione o botão de ligar e o de aumentar volume
