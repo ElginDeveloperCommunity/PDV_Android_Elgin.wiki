@@ -11,7 +11,7 @@ Configurações > sobre o telefone > actualização de sistema > verificar atual
 <hr>
 
 Para iniciarmos a atualização manual do firmware, é necessário fazer o download do 
-arquivo <b>“[B2381_A1_ELGIN_V1.0.4_20210811-OTA](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/blob/master/Firmware/B2381_A1_ELGIN_V1.0.4_20210811-OTA.zip)”</b> no equipamento M10. O arquivo 
+arquivo de firmware desejado, disponível no diretório <b>“[Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/blob/master/Firmware)”</b> no equipamento M10. O arquivo 
 se encontra em nosso GitHub, na pasta <b>“[PDV_Android_M8_M10/Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/tree/master/Firmware)”.</b>
 
 ## Passo a passo para a atualização
