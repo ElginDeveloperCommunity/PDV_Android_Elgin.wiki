@@ -1,7 +1,7 @@
 Olá parceiro de software Elgin e Bematech,
 
 
-Nesta documentação, iremos mostrar como ajustar a questão dos aplicativos Android nos MiniPDVs M8 e M10 solicitarem permissão para dos equipamentos SMART SAT Elgin, s@tGo Bematech (focos desse tutorial) ou qualquer outro dispositivo conectado nas portas USB.
+Nesta documentação, iremos mostrar como ajustar a questão dos aplicativos Android nos MiniPDVs M8 e M10 solicitarem permissão para os equipamentos SMART SAT Elgin, s@tGo Bematech (focos desse tutorial) ou qualquer outro dispositivo conectado nas portas USB.
 
 Basicamente, basta fazer o seguinte:
 
@@ -23,7 +23,7 @@ Caso queira saber mais sobre o assunto, sugerimos a leitura da documentação of
 <br><br/>
 
 Abraço,  
-Equipe Elgin Developers Community
+Comunidade de Desenvolvedores Elgin
 
 
 
