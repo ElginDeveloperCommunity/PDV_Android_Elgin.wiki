@@ -11,8 +11,8 @@ Configurações > sobre o telefone > actualização de sistema > verificar atual
 <hr>
 
 Para iniciarmos a atualização manual do firmware, é necessário fazer o download do 
-arquivo <b>“[B2381_A1_ELGIN_V1.0.4_20210811-OTA](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/blob/master/Firmware/B2381_A1_ELGIN_V1.0.4_20210811-OTA.zip)”</b> no equipamento M10. O arquivo 
-se encontra em nosso GitHub, na pasta <b>“[PDV_Android_M8_M10/Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_M8_M10/tree/master/Firmware)”.</b>
+arquivo <b>“[B2381_A1_ELGIN_V1.0.4_20210811-OTA](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/blob/master/Firmware/B2381_A1_ELGIN_V1.0.4_20210811-OTA.zip)”</b> no equipamento M10. O arquivo 
+se encontra em nosso GitHub, na pasta <b>“[PDV_Android_M8_M10/Firmware](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/tree/master/Firmware)”.</b>
 
 ## Passo a passo para a atualização
 **1º** Com o equipamento desligado, pressione o botão de ligar e o de aumentar volume
@@ -48,7 +48,7 @@ exemplo, utilizamos a pasta <b>“/Download”</b> e execute o arquivo.
 equipamento será reiniciado e estará atualizado.
 
 **OBS: Para confirmar se o equipamento foi atualizado corretamente, verificar em suas configurações a versão do firmware, conforme o passo a passo:**
-**Configurações > sobre o telefone > Actualização de sistema > Versão atual 1.0.4**
+**Configurações > sobre o telefone > Actualização de sistema > A versão deverá ser compatível com o pacote que você aplicou**
 
 ![08](https://user-images.githubusercontent.com/78883867/165961099-5f952e9c-b001-40d4-901f-b067b84c4fe6.png)
 
