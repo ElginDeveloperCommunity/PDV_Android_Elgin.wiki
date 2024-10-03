@@ -68,5 +68,6 @@ Caso já tenha recebido o acesso a loja, siga os passos abaixo!
 ![image](https://github.com/user-attachments/assets/18d42bc5-aaaa-4277-8f2b-7627b8f0a30d)
 
 
+`FAQ criada em 03/10/2024 por R.S`
 
 
