@@ -69,6 +69,11 @@ Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Lo
 
 ![image](https://github.com/user-attachments/assets/18d42bc5-aaaa-4277-8f2b-7627b8f0a30d)
 
+.
+.
+
+[VOLTAR AO INICIO](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#1---apresenta%C3%A7%C3%A3o-inicial)
+
 
 `FAQ criada em 03/10/2024 por R.S`
 
