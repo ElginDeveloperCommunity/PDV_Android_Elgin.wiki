@@ -53,4 +53,20 @@ Caso já tenha recebido o acesso a loja, siga os passos abaixo!
 
 ![image](https://github.com/user-attachments/assets/43ec32e1-d15a-47b8-b3f1-1e447b89747a)
 
-5 - Ao finalizar
+5 - Ao finalizar, irá carregar uma pagina para que possa habilitar algumas opções. Uma delas é a parte de modelos que deseja habilitar para download do aplicativo.
+
+![image](https://github.com/user-attachments/assets/4e3f74c4-0580-4fd7-a9fb-fe04f19157e5)
+
+6 - Após marcar as opções necessárias e desejaveis, clique em "Pré-Visualização" ao final da pagina. Caso esteja tudo OK, clique em "Enviar" para fazer o upload do aplicativo. 
+
+![image](https://github.com/user-attachments/assets/4eaaa912-44b2-4f7c-b347-2331e35033c8)
+
+![image](https://github.com/user-attachments/assets/9fe11ad1-6e5a-41ff-801f-9cc07e4724fd)
+
+7 - Caso tenha dado tudo certo, seu aplicativo ficará disponivel na aba inicial da loja, e assim que o equipamento estiver com conexão a internet, fará o download automatico do aplicativo
+
+![image](https://github.com/user-attachments/assets/18d42bc5-aaaa-4277-8f2b-7627b8f0a30d)
+
+
+
+
