@@ -1,4 +1,4 @@
-## APRESENTAÇÃO INICIAL
+## 1 - APRESENTAÇÃO INICIAL
 
 Olá parceiro Elgin! No material abaixo veremos algumas opções da Loja Imin Kit para cadastro de equipamentos da Linha Pos GO.
 
@@ -6,7 +6,7 @@ Atenção! Caso ainda não tenha recebido seu cadastro na loja, acione via whats
 
 Caso já tenha recebido o acesso a loja, siga os passos abaixo!
 
-## LOGIN
+## 2 - LOGIN
 
 1 - Verifique sua caixa de e-mail (verifique também a caixa de SPAM), copie seu login e password de acesso a loja Imin. 
 
@@ -16,16 +16,41 @@ Caso já tenha recebido o acesso a loja, siga os passos abaixo!
 
 ![image](https://github.com/user-attachments/assets/206f8e4f-8cad-4702-b5f8-b82e3266171c)
 
-## CRIAR ACESSO PARA SEUS CLIENTES
+.
 
-## CADASTRAR EQUIPAMENTOS DE CLIENTES
+## 3 - CADASTRAR EQUIPAMENTOS DE CLIENTES
 
 1 - O primeiro passo é verificar se o número de série que deseja cadastrar, esta vinculado a sua loja. Para isso, clique em "Device Management" e depois em "Device List". Digite o número de série do equipamento no campo **SN** e clique em "Search".
 
 ![image](https://github.com/user-attachments/assets/c2305778-a7ed-4e6e-a6e4-dd05ea319664)
 
-2 - Se ele não aparecer para você, confira o número de serie junto ao cliente. Caso esteja correto, acione nossa equipe pelo Whatsapp 11 99851-9559 e selecione a opção **3 - Integração com Hardwares Elgin**, e solicite que o serial seja transferido para a sua loja. 
+2 - Se ele não aparecer para você, confira o número de serie junto ao cliente. **Caso esteja correto**, acione nossa equipe pelo Whatsapp 11 99851-9559 e selecione a opção **3 - Integração com Hardwares Elgin**, e solicite que o serial seja transferido para a sua loja. 
+
+![image](https://github.com/user-attachments/assets/9eef18c4-0349-4fd0-94cc-1cc3714878af)
 
 
-2- Para adicionar os equipamentos de seus clientes em sua loja para disponibilidade de aplicativos, clique em 
+3- Se o número de serie aparecer na consulta acima, significa que já esta cadastrado para sua loja Imin. Agora é só fazer o gerenciamento desse equipamento disponibilizando aplicativos e etc...
 
+![image](https://github.com/user-attachments/assets/2c828100-ddc9-46a9-954c-5d4ccb40dd9c)
+
+.
+
+## 4 - CADASTRAR APLICATIVOS
+
+1 - Para subir um aplicativo para sua loja, clique em "Imin Store", selecione "My Apps" e clique em "+ Add app".
+
+![image](https://github.com/user-attachments/assets/3822f53f-0b1f-43b1-943f-37f56e5b9b2e)
+
+2 - Marque a caixa de aceitação do termo, e depois clique em "Confirm"
+
+![image](https://github.com/user-attachments/assets/cba11e11-146c-4c6e-b99e-f26c29f0b6be)
+
+3 - Selecione o aplicativo que deseja fazer upload, e clique em "Abrir"
+
+![image](https://github.com/user-attachments/assets/86be86c9-11f1-4b59-b488-b3f3aa9b7b4c)
+
+4 - Nesse momento a loja começará a carregar o aplicativo
+
+![image](https://github.com/user-attachments/assets/43ec32e1-d15a-47b8-b3f1-1e447b89747a)
+
+5 - Ao finalizar
