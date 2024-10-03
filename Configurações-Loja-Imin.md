@@ -1,10 +1,10 @@
 ## 1 - APRESENTAÇÃO INICIAL
 
-Olá parceiro Elgin! No material abaixo veremos algumas opções da Loja Imin Kit para cadastro de equipamentos da Linha Pos GO.
+Olá parceiro Elgin! No material abaixo veremos algumas opções da Loja Imin para cadastro de equipamentos da Linha Pos GO.
 
 Atenção! Caso ainda não tenha recebido seu cadastro na loja, acione via whatsapp o número 11 99851-9559 e selecione a opção **3 - Integração com Hardwares Elgin** e peça para que seu usuário seja criado. Lembrando que esse usuário é um unico por loja e destinado apenas as revendas/Software Houses. O usuário dos seus clientes, será criado através da sua propria loja Imin!!!
 
-Caso já tenha recebido o acesso a loja, siga os passos abaixo!
+Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Login](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#2---login), [Cadastrar equipamentos](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#3---cadastrar-equipamentos-de-clientes) ou fazer  [Upload de apps.](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#4---cadastrar-aplicativos)
 
 ## 2 - LOGIN
 
