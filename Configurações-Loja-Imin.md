@@ -2,7 +2,7 @@
 
 Olá parceiro Elgin! No material abaixo veremos algumas opções da Loja Imin para cadastro de equipamentos da Linha Pos GO.
 
-Atenção! Caso ainda não tenha recebido seu cadastro na loja, acione via whatsapp o número 11 99851-9559 e selecione a opção **3 - Integração com Hardwares Elgin** e peça para que seu usuário seja criado. Lembrando que esse usuário é um unico por loja e destinado apenas as revendas/Software Houses. O usuário dos seus clientes, será criado através da sua propria loja Imin!!!
+Atenção! Caso ainda não tenha recebido seu cadastro na loja, acione via Whatsapp [(11) 99851-9559](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) e selecione a opção **3 - Integração com Hardwares Elgin** e peça para que seu usuário seja criado. Lembrando que esse usuário é um unico por loja e destinado apenas as revendas/Software Houses. O usuário dos seus clientes, será criado através da sua propria loja Imin!!!
 
 Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Login](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#2---login), [Cadastrar equipamentos](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#3---cadastrar-equipamentos-de-clientes) ou fazer  [Upload de apps.](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#4---cadastrar-aplicativos)
 
@@ -18,13 +18,15 @@ Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Lo
 
 .
 
-## 3 - CADASTRAR EQUIPAMENTOS DE CLIENTES
+## 3 - CADASTRAR EQUIPAMENTOS
 
-1 - O primeiro passo é verificar se o número de série que deseja cadastrar, esta vinculado a sua loja. Para isso, clique em "Device Management" e depois em "Device List". Digite o número de série do equipamento no campo **SN** e clique em "Search".
+0 - Somente é possivel gerenciar equipamentos e liberar aplicativos para equipamentos que estão sob sua gestão, ou de lojas criadas a partir da sua. 
+
+1 - O primeiro passo é verificar se o número de série que deseja cadastrar, já esta vinculado a sua loja. Para isso, clique em "Device Management" e depois em "Device List". Digite o número de série do equipamento no campo **SN** e clique em "Search".
 
 ![image](https://github.com/user-attachments/assets/c2305778-a7ed-4e6e-a6e4-dd05ea319664)
 
-2 - Se ele não aparecer para você, confira o número de serie junto ao cliente. **Caso esteja correto**, acione nossa equipe pelo Whatsapp 11 99851-9559 e selecione a opção **3 - Integração com Hardwares Elgin**, e solicite que o serial seja transferido para a sua loja. 
+2 - Se ele não aparecer para você, confira se o número de serie está correto. **Caso esteja correto**, acione nossa equipe pelo Whatsapp [(11) 99851-9559](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) e selecione a opção **3 - Integração com Hardwares Elgin**, e solicite que o serial seja transferido para a sua loja. 
 
 ![image](https://github.com/user-attachments/assets/9eef18c4-0349-4fd0-94cc-1cc3714878af)
 
