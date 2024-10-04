@@ -6,7 +6,7 @@ Atenção! Caso ainda não tenha recebido seu cadastro na loja, acione via Whats
 
 Caso já tenha recebido o acesso a loja, clique na opção desejada: 
 * [Fazer Login](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#2---login)
-* [Cadastrar equipamentos](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#3---cadastrar-equipamentos-de-clientes)
+* [Cadastrar Equipamentos](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#3---cadastrar-equipamentos)
 * [Upload de apps](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#4---cadastrar-aplicativos)
 * [Criar Grupos de equipamentos ou empresas](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#5---criar-grupos-de-empresasequipamentos)
 * [Habilitar Modo Kiosk](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#6---modo-kiosk)
@@ -124,6 +124,10 @@ A ideia de se criar um grupo de dispositivos, pode ser usado para um controle di
 2. Na janela de prompt, navegue até o grupo/subgrupo desejado e clique em "OK". Uma mensagem informará que a operação tenha sido bem-sucedida.
 
 ![image](https://github.com/user-attachments/assets/37c1ac01-71d5-451f-a0a6-0c1343130824)
+.
+
+.
+[VOLTAR AO INICIO](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#1---apresenta%C3%A7%C3%A3o-inicial)
 .
 
 .
