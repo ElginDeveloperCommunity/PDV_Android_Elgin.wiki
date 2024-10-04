@@ -70,9 +70,64 @@ Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Lo
 ![image](https://github.com/user-attachments/assets/18d42bc5-aaaa-4277-8f2b-7627b8f0a30d)
 
 .
+
 .
 
+## 5 - CRIAR GRUPOS DE EMPRESAS/EQUIPAMENTOS
+### Para que serve os Grupos
+
+A ideia de se criar um grupo de dispositivos, pode ser usado para um controle diferenciado entre grupos de equipamentos. Por exemplo, em casos onde uma certa quantidade de equipamentos (ou lojas) usarão o modo Kiosk, e outro grupo de equipamentos (ou lojas) terão o uso do equipamento de forma mais livre. Ou também para separar por modelos, ou até mesmo por casos de equipamentos que receberão um tipo diferente de aplicativos. Com isso, evita de ficar selecionando todas as vezes, numero de serie por numero de série. Por esse motivo, é indicado a criação de um grupo nomeado, do qual fica mais facil gerenciar cada tipo de comando enviado em conjunto. 
+
+É possivel criar um grupo a partir de Todos os dispositivos, e também um grupo a partir de um outro grupo ja criado anteriormente. Lembrando que a hierarquia para agrupamento suporte de nível máximo até 2 subgrupos de camadas.
+
+### Criar Grupos
+
+1 - Para criar um grupo a partir de Todos os Dispositivos, acesse a loja Imin e clique na opção "Device Management", em seguida clique em "Remote Control" e por ultimo clique no icone de "+"  ao lado de "All Device". 
+
+![image](https://github.com/user-attachments/assets/b8afd861-bc9d-47a8-b6bb-31522fa6565f)
+
+2 - Preencha com o nome que deseja, e clique em "OK".
+
+![image](https://github.com/user-attachments/assets/7b923ce8-9d37-4494-97a1-fde866ce96df)
+
+
+3 - Para criar um grupo a partir de outro grupo, basta fazer o mesmo processo acima, mas ao invés de clicar em "Device Management", clique a partir do grupo que deseja criar um sub-grupo...
+
+### Mover dispositivos para grupos criados
+
+1 - Selecione um ou vários dispositivos, clique na opção de operação em lote no canto superior direito “Mover para”.
+
+![image](https://github.com/user-attachments/assets/831dba1f-cc77-4587-808c-9de602927921)
+
+2. Na janela de prompt, navegue até o grupo/subgrupo desejado e clique em "OK". Uma mensagem informará que a operação tenha sido bem-sucedida.
+
+![image](https://github.com/user-attachments/assets/37c1ac01-71d5-451f-a0a6-0c1343130824)
+.
+
+.
+
+## 6 - MODO KIOSK
+### Para que serve o Modo Kiosk
+
+No modo Kiosk, o usuário pode definir o aplicativo do modo quiosque para ser lançado no respectivo modelo de série ou grupo de dispositivos específico que está disponível na loja. Quando os aplicativos do modo quiosque são definidos, o aplicativo é iniciado no dispositivo sem barra de status e barra de navegação durante a próxima inicialização.
+
+### Habilitar Modo Kiosk
+
+1 - Para habilitar o modo Kiosk, clique em "System" e selecione a opção "Kiosk Mode".
+
+![image](https://github.com/user-attachments/assets/9dc779fd-8156-4f43-806e-910aec8aaa80)
+
+
+
+
+
+
+
+
 [VOLTAR AO INICIO](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#1---apresenta%C3%A7%C3%A3o-inicial)
+
+
+
 
 
 `FAQ criada em 03/10/2024 por R.S`
