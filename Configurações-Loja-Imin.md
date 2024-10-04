@@ -18,6 +18,12 @@ Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Lo
 
 .
 
+.
+[VOLTAR AO INICIO](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#1---apresenta%C3%A7%C3%A3o-inicial)
+.
+
+.
+
 ## 3 - CADASTRAR EQUIPAMENTOS
 
 0 - Somente é possivel gerenciar equipamentos e liberar aplicativos para equipamentos que estão sob sua gestão, ou de lojas criadas a partir da sua. 
@@ -34,6 +40,12 @@ Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Lo
 3- Se o número de serie aparecer na consulta acima, significa que já esta cadastrado para sua loja Imin. Agora é só fazer o gerenciamento desse equipamento disponibilizando aplicativos e etc...
 
 ![image](https://github.com/user-attachments/assets/2c828100-ddc9-46a9-954c-5d4ccb40dd9c)
+
+.
+
+.
+[VOLTAR AO INICIO](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#1---apresenta%C3%A7%C3%A3o-inicial)
+.
 
 .
 
@@ -69,6 +81,10 @@ Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Lo
 
 ![image](https://github.com/user-attachments/assets/18d42bc5-aaaa-4277-8f2b-7627b8f0a30d)
 
+.
+
+.
+[VOLTAR AO INICIO](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#1---apresenta%C3%A7%C3%A3o-inicial)
 .
 
 .
@@ -118,18 +134,25 @@ No modo Kiosk, o usuário pode definir o aplicativo do modo quiosque para ser la
 ![image](https://github.com/user-attachments/assets/9dc779fd-8156-4f43-806e-910aec8aaa80)
 
 
+2 - Clique em "Adicionar", selecione se quer habilitar por "Modelo" ou "Grupo Criado" (Nesse teste estamos habilitando por grupo).Selecione o nome do grupo que irá aplicar a configuração. Em "Rule name", dê um nome para a sua regra criada. em "Password Rule" selecione a quantidade de caracteres que a sua senha de habilitar/desabilitar terá, e em seguida digite qual será essa senha. Por ultimo, é só selecionar os aplicativos que devem subir com o modo Kiosk e clicar em "Confirmar" e depois em "OK".  
 
+![image](https://github.com/user-attachments/assets/7df18af6-d12d-4f71-9fcb-701b356f1816)
 
+![image](https://github.com/user-attachments/assets/2f3b0c47-a994-419d-8585-38aec80d4a85)
 
+3 - Nesse momento o status ficará como PENDENTE até que clique na opção "Release". Após isso, reinicie o(s) equipamento(s) que aplicou a configuração para que receba o comando.
 
+![image](https://github.com/user-attachments/assets/14b8f1c5-beeb-469d-81d5-e11aa6ec36bd)
 
+![image](https://github.com/user-attachments/assets/bc37bcf8-940f-4cdd-a278-32fb95fd739d)
+
+.
+
+.
 
 [VOLTAR AO INICIO](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#1---apresenta%C3%A7%C3%A3o-inicial)
 
 
 
-
-
 `FAQ criada em 03/10/2024 por R.S`
-
 
