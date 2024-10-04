@@ -4,7 +4,13 @@ Olá parceiro Elgin! No material abaixo veremos algumas opções da Loja Imin pa
 
 Atenção! Caso ainda não tenha recebido seu cadastro na loja, acione via Whatsapp [(11) 99851-9559](https://api.whatsapp.com/send/?phone=%2B5511998519559&text&type=phone_number&app_absent=0) e selecione a opção **3 - Integração com Hardwares Elgin** e peça para que seu usuário seja criado. Lembrando que esse usuário é um unico por loja e destinado apenas as revendas/Software Houses. O usuário dos seus clientes, será criado através da sua propria loja Imin!!!
 
-Caso já tenha recebido o acesso a loja, selecione a opção desejada. Fazer [Login](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#2---login), [Cadastrar equipamentos](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#3---cadastrar-equipamentos-de-clientes) ou fazer  [Upload de apps.](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#4---cadastrar-aplicativos)
+Caso já tenha recebido o acesso a loja, clique na opção desejada: 
+* [Fazer Login](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#2---login)
+* [Cadastrar equipamentos](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#3---cadastrar-equipamentos-de-clientes)
+* [Upload de apps](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#4---cadastrar-aplicativos)
+* [Criar Grupos de equipamentos ou empresas](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#5---criar-grupos-de-empresasequipamentos)
+* [Habilitar Modo Kiosk](https://github.com/ElginDeveloperCommunity/PDV_Android_Elgin/wiki/Configura%C3%A7%C3%B5es-Loja-Imin#6---modo-kiosk)
+
 
 ## 2 - LOGIN
 
