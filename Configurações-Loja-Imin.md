@@ -73,9 +73,10 @@ Caso já tenha recebido o acesso a loja, clique na opção desejada:
 
 ![image](https://github.com/user-attachments/assets/43ec32e1-d15a-47b8-b3f1-1e447b89747a)
 
-5 - Ao finalizar, irá carregar uma pagina para que possa habilitar algumas opções. Uma delas é a parte de modelos que deseja habilitar para download do aplicativo.
+5 - Ao finalizar, irá carregar uma pagina para que possa habilitar algumas opções. Uma delas é a parte de modelos que deseja habilitar para download do aplicativo. Em modelos pode deixar todos os devices selecionados. 
 
-![image](https://github.com/user-attachments/assets/4e3f74c4-0580-4fd7-a9fb-fe04f19157e5)
+![Imagem do WhatsApp de 2024-10-14 à(s) 14 34 43_e2990922](https://github.com/user-attachments/assets/f92eca5a-9975-436d-ad02-0ddd2055bbf7)
+
 
 6 - Após marcar as opções necessárias e desejaveis, clique em "Pré-Visualização" ao final da pagina. Caso esteja tudo OK, clique em "Enviar" para fazer o upload do aplicativo. 
 
